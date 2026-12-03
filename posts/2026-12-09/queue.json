@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-09",
+    "items":  [
+                  {
+                      "id":  "R13",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R13-reel.mp4"
+                                ],
+                      "cover":  "R13-cover.jpg",
+                      "caption":  "Musicians have scales; perfumers have the organ.\n\nThe tiered desk of bottles lets a perfumer compose by reaching, the way an organist plays. It’s why perfumery borrowed its whole vocabulary from music.\n\nFollow for more of perfumery’s hidden vocabulary.\n\n#perfumeorgan #perfumer #fragranceculture #perfumery",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-04"
+                  },
+                  {
+                      "id":  "story1-R13",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R13.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Learn",
+                      "note":  null,
+                      "original_date":  "2026-12-04"
+                  },
+                  {
+                      "id":  "story2-S13",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S13.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-04"
+                  }
+              ],
+    "original_date":  "2026-12-04"
+}

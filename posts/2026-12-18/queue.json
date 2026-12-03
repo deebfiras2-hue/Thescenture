@@ -1,0 +1,67 @@
+{
+    "date":  "2026-12-18",
+    "items":  [
+                  {
+                      "id":  "C10",
+                      "type":  "carousel",
+                      "time_utc":  "17:00",
+                      "files":  [
+                                    "C10-slide-01.jpg",
+                                    "C10-slide-02.jpg",
+                                    "C10-slide-03.jpg",
+                                    "C10-slide-04.jpg",
+                                    "C10-slide-05.jpg",
+                                    "C10-slide-06.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "Reformulation is perfume’s favourite complaint, and it deserves a more honest conversation.\n\nRegulation, supply and the variability of naturals all force change. Some versions lose character; some are the only reason a perfume still exists.\n\nThe reformulation you’ll never forgive?\n\n#reformulation #ifra #perfumeopinion #vintageperfume",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-13"
+                  },
+                  {
+                      "id":  "R22",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R22-reel.mp4"
+                                ],
+                      "cover":  "R22-cover.jpg",
+                      "caption":  "The sea smells of salt and seaweed. ‘Ocean’ perfume smells of something else entirely.\n\nCalone helped give the 1990s its idea of fresh: airy, watery, faintly melon. Perfume rarely copies nature; it invents a version we agree to believe.\n\nWere you an aquatic kid?\n\n#calone #aquaticfragrance #90sperfume #perfumeeducation",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-13"
+                  },
+                  {
+                      "id":  "story1-R22",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R22.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Ingredients",
+                      "note":  null,
+                      "original_date":  "2026-12-13"
+                  },
+                  {
+                      "id":  "story2-S22",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S22.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-13"
+                  }
+              ],
+    "original_date":  "2026-12-13"
+}

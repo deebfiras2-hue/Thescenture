@@ -1,0 +1,53 @@
+{
+    "date":  "2026-12-04",
+    "items":  [
+                  {
+                      "id":  "C04",
+                      "type":  "carousel",
+                      "time_utc":  "17:00",
+                      "files":  [
+                                    "C04-slide-01.jpg",
+                                    "C04-slide-02.jpg",
+                                    "C04-slide-03.jpg",
+                                    "C04-slide-04.jpg",
+                                    "C04-slide-05.jpg",
+                                    "C04-slide-06.jpg",
+                                    "C04-slide-07.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "Five families, five well-documented classics, and one safe exit.\n\nThese are editorial picks chosen by family and reputation, described by their official notes. No brand paid to be here, and this post has no affiliate links. Prices vary by size and retailer.\n\nSave it for your gift list.\n\n#giftguide #perfumegift #christmasgifts #fragrance",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-11-29"
+                  },
+                  {
+                      "id":  "R08",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R08-reel.mp4"
+                                ],
+                      "cover":  "R08-cover.jpg",
+                      "caption":  "Perfume is one of the most-given gifts and one of the easiest to get wrong.\n\nThe method: find what they already wear, identify the family, stay inside it. When in doubt, a discovery set beats a confident guess.\n\nSave this for your gift list.\n\n#perfumegift #giftguide #fragrance #christmasgifts",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-11-29"
+                  },
+                  {
+                      "id":  "story1-S08",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-S08.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-11-29"
+                  }
+              ],
+    "original_date":  "2026-11-29"
+}

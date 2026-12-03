@@ -1,0 +1,85 @@
+{
+    "date":  "2026-12-25",
+    "items":  [
+                  {
+                      "id":  "C13",
+                      "type":  "carousel",
+                      "time_utc":  "17:00",
+                      "files":  [
+                                    "C13-slide-01.jpg",
+                                    "C13-slide-02.jpg",
+                                    "C13-slide-03.jpg",
+                                    "C13-slide-04.jpg",
+                                    "C13-slide-05.jpg",
+                                    "C13-slide-06.jpg",
+                                    "C13-slide-07.jpg",
+                                    "C13-slide-08.jpg",
+                                    "C13-slide-09.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "The words on a notes list, demystified.\n\nPart one of an ongoing glossary. Save it now; it grows every month.\n\nWhich word should be in part two?\n\n#perfumeglossary #isoesuper #hedione #labdanum #fragranceeducation",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-20"
+                  },
+                  {
+                      "id":  "R29",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R29-reel.mp4"
+                                ],
+                      "cover":  "R29-cover.jpg",
+                      "caption":  "‘Rose’ on a notes list hides a choice.\n\nDistil the petals and you get rose otto. Extract them with solvents and you get rose absolute, by some accounts closer to a fresh rose. It takes around 3,000 kg of petals to make a single kilo of oil.\n\nOtto or absolute: which would you choose?\n\n#rose #roseotto #perfumeingredients #fragrancecomparison #bulgarianrose",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-20"
+                  },
+                  {
+                      "id":  "story1-C13",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-C13.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Learn",
+                      "note":  null,
+                      "original_date":  "2026-12-20"
+                  },
+                  {
+                      "id":  "story2-R29",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-R29.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Ingredients",
+                      "note":  null,
+                      "original_date":  "2026-12-20"
+                  },
+                  {
+                      "id":  "story3-S29",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-3-S29.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-20"
+                  }
+              ],
+    "original_date":  "2026-12-20"
+}

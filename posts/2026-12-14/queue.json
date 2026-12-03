@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-14",
+    "items":  [
+                  {
+                      "id":  "R18",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R18-reel.mp4"
+                                ],
+                      "cover":  "R18-cover.jpg",
+                      "caption":  "A perfume named after an island became a whole branch of the family tree.\n\nCoty’s Chypre (1917) set bright bergamot against dark oakmoss and labdanum. That tension still defines the family, even as regulation has changed how oakmoss can be used.\n\nFollow for the next family.\n\n#chypre #oakmoss #perfumehistory #mitsouko #fragrancefamilies",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-09"
+                  },
+                  {
+                      "id":  "story1-R18",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R18.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Learn",
+                      "note":  null,
+                      "original_date":  "2026-12-09"
+                  },
+                  {
+                      "id":  "story2-S18",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S18.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  "Ask us",
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-09"
+                  }
+              ],
+    "original_date":  "2026-12-09"
+}

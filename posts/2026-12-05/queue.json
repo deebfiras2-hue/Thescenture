@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-05",
+    "items":  [
+                  {
+                      "id":  "R09",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R09-reel.mp4"
+                                ],
+                      "cover":  "R09-cover.jpg",
+                      "caption":  "‘Leather’ is a smell your brain assembles.\n\nPerfumers combine materials until the sum reads as hide and suede. That construction is called an accord, the closest thing perfumery has to a musical chord.\n\nWhich accord should we take apart next?\n\n#leatherperfume #accord #perfumeeducation #howperfumeismade",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-11-30"
+                  },
+                  {
+                      "id":  "story1-R09",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R09.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Learn",
+                      "note":  null,
+                      "original_date":  "2026-11-30"
+                  },
+                  {
+                      "id":  "story2-S09",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S09.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-11-30"
+                  }
+              ],
+    "original_date":  "2026-11-30"
+}

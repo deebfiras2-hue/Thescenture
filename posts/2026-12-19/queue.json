@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-19",
+    "items":  [
+                  {
+                      "id":  "R23",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R23-reel.mp4"
+                                ],
+                      "cover":  "R23-cover.jpg",
+                      "caption":  "Before 1992, smelling like dessert wasn’t really a perfume category.\n\nThierry Mugler’s Angel paired praline and vanilla with dark patchouli, and is credited as the first modern gourmand. Every sweet perfume trend since sits on its family tree.\n\nGourmand: love it or too sweet?\n\n#angel #mugler #gourmand #perfumehistory #fragrance",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-14"
+                  },
+                  {
+                      "id":  "story1-R23",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R23.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Discover",
+                      "note":  null,
+                      "original_date":  "2026-12-14"
+                  },
+                  {
+                      "id":  "story2-S23",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S23.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-14"
+                  }
+              ],
+    "original_date":  "2026-12-14"
+}

@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-23",
+    "items":  [
+                  {
+                      "id":  "R27",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R27-reel.mp4"
+                                ],
+                      "cover":  "R27-cover.jpg",
+                      "caption":  "Before the candles and perfumes, there was a shop of fabrics and curiosities on the Left Bank.\n\nDiptyque’s founders were artists and designers first, which explains a lot about the house that followed.\n\nFollow for more house stories.\n\n#diptyque #perfumehouse #nichefragrance #paris",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-18"
+                  },
+                  {
+                      "id":  "story1-R27",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R27.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Houses",
+                      "note":  null,
+                      "original_date":  "2026-12-18"
+                  },
+                  {
+                      "id":  "story2-S27",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S27.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-18"
+                  }
+              ],
+    "original_date":  "2026-12-18"
+}

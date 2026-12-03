@@ -1,0 +1,83 @@
+{
+    "date":  "2026-12-11",
+    "items":  [
+                  {
+                      "id":  "C07",
+                      "type":  "carousel",
+                      "time_utc":  "17:00",
+                      "files":  [
+                                    "C07-slide-01.jpg",
+                                    "C07-slide-02.jpg",
+                                    "C07-slide-03.jpg",
+                                    "C07-slide-04.jpg",
+                                    "C07-slide-05.jpg",
+                                    "C07-slide-06.jpg",
+                                    "C07-slide-07.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "A rose can become two different raw materials depending on how you extract it.\n\nDistillation, expression, solvents, CO₂, enfleurage: the method shapes the smell as much as the plant does.\n\nSave this; it explains half the words on a notes list.\n\n#perfumemaking #distillation #absolute #fragranceeducation #howperfumeismade",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-06"
+                  },
+                  {
+                      "id":  "R15",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R15-reel.mp4"
+                                ],
+                      "cover":  "R15-cover.jpg",
+                      "caption":  "There was no fern in it. Perfumery named a family after one anyway.\n\nFougère Royale (Houbigant, 1882) built an imaginary fern from lavender, oakmoss and coumarin, a material first synthesised in 1868. The fougère genre still follows that blueprint.\n\nFollow for the next family tree.\n\n#fougere #coumarin #perfumehistory #tonka #barbershop",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-06"
+                  },
+                  {
+                      "id":  "story1-C07",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-C07.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Learn",
+                      "note":  null,
+                      "original_date":  "2026-12-06"
+                  },
+                  {
+                      "id":  "story2-R15",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-R15.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Ingredients",
+                      "note":  null,
+                      "original_date":  "2026-12-06"
+                  },
+                  {
+                      "id":  "story3-S15",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-3-S15.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-06"
+                  }
+              ],
+    "original_date":  "2026-12-06"
+}

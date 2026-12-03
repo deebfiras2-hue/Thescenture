@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-26",
+    "items":  [
+                  {
+                      "id":  "R30",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R30-reel.mp4"
+                                ],
+                      "cover":  "R30-cover.jpg",
+                      "caption":  "Thirty-two years ago, a perfume shrugged at the idea of “for him” and “for her”.\n\nCK One (1994), by Alberto Morillas and Harry Fremont for Calvin Klein, is often described as the first fragrance openly marketed as unisex, and it became the first to win wide popularity in the US.\n\nDo you wear perfume from “the other side” of the counter?\n\n#ckone #calvinklein #unisexfragrance #perfumehistory #90s",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-21"
+                  },
+                  {
+                      "id":  "story1-R30",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R30.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Discover",
+                      "note":  null,
+                      "original_date":  "2026-12-21"
+                  },
+                  {
+                      "id":  "story2-S30",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S30.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-21"
+                  }
+              ],
+    "original_date":  "2026-12-21"
+}

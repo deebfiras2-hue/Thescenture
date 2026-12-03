@@ -1,0 +1,83 @@
+{
+    "date":  "2026-12-06",
+    "items":  [
+                  {
+                      "id":  "C05",
+                      "type":  "carousel",
+                      "time_utc":  "17:00",
+                      "files":  [
+                                    "C05-slide-01.jpg",
+                                    "C05-slide-02.jpg",
+                                    "C05-slide-03.jpg",
+                                    "C05-slide-04.jpg",
+                                    "C05-slide-05.jpg",
+                                    "C05-slide-06.jpg",
+                                    "C05-slide-07.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "Years of patience in a single note.\n\nOrris roots are stored for years before their scent fully develops: freshly harvested, they contain no irones at all. It’s one reason iris perfumes often sit at the top of a price range.\n\nPowdery: love it or avoid it?\n\nIllustration: Köhler’s Medizinal-Pflanzen (1887), public domain.\n\n#orris #iris #perfumeingredients #fragranceeducation #powdery",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-01"
+                  },
+                  {
+                      "id":  "R10",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R10-reel.mp4"
+                                ],
+                      "cover":  "R10-cover.jpg",
+                      "caption":  "Some perfumes try to smell like a flower. Odeur 53 tried to smell like an idea.\n\nIts note list reads like a found poem: oxygen, a flash of metal, nail polish. In 1998 that was a provocation. Today it reads like a blueprint for conceptual perfumery.\n\nWould you wear an anti-perfume?\n\n#commedesgarcons #odeur53 #nichefragrance #conceptualperfume",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-01"
+                  },
+                  {
+                      "id":  "story1-C05",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-C05.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Ingredients",
+                      "note":  null,
+                      "original_date":  "2026-12-01"
+                  },
+                  {
+                      "id":  "story2-R10",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-R10.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Discover",
+                      "note":  null,
+                      "original_date":  "2026-12-01"
+                  },
+                  {
+                      "id":  "story3-S10",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-3-S10.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Discover",
+                      "note":  null,
+                      "original_date":  "2026-12-01"
+                  }
+              ],
+    "original_date":  "2026-12-01"
+}

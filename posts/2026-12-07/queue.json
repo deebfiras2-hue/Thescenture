@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-07",
+    "items":  [
+                  {
+                      "id":  "R11",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R11-reel.mp4"
+                                ],
+                      "cover":  "R11-cover.jpg",
+                      "caption":  "The word ‘musk’ survived; the deer, thankfully, are out of the formula.\n\nModern musks are synthetic, and they’re a big part of why so many perfumes now smell clean and skin-close. Some people can’t smell certain musks at all, which explains a lot of ‘I can’t smell anything’ reviews.\n\nCan you smell musk? Yes or no below.\n\n#musk #whitemusk #perfumeeducation #anosmia #fragrance",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-02"
+                  },
+                  {
+                      "id":  "story1-R11",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R11.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Ingredients",
+                      "note":  null,
+                      "original_date":  "2026-12-02"
+                  },
+                  {
+                      "id":  "story2-S11",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S11.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  "Ask us",
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-02"
+                  }
+              ],
+    "original_date":  "2026-12-02"
+}

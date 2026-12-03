@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-12",
+    "items":  [
+                  {
+                      "id":  "R16",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R16-reel.mp4"
+                                ],
+                      "cover":  "R16-cover.jpg",
+                      "caption":  "Two famous figs, one author.\n\nOlivia Giacobetti composed Premier Figuier for L’Artisan Parfumeur in 1994, then Philosykos for Diptyque in 1996. If fig is your note, her work is the place to start.\n\nFig: yes or no?\n\n#fig #oliviagiacobetti #lartisanparfumeur #diptyque #nichefragrance",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-07"
+                  },
+                  {
+                      "id":  "story1-R16",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R16.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Discover",
+                      "note":  null,
+                      "original_date":  "2026-12-07"
+                  },
+                  {
+                      "id":  "story2-S16",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S16.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-07"
+                  }
+              ],
+    "original_date":  "2026-12-07"
+}

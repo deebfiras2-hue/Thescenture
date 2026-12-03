@@ -1,0 +1,49 @@
+{
+    "date":  "2026-12-16",
+    "items":  [
+                  {
+                      "id":  "R20",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R20-reel.mp4"
+                                ],
+                      "cover":  "R20-cover.jpg",
+                      "caption":  "The vocabulary, sorted.\n\nLongevity: duration. Projection: radius. Sillage: the trail behind you. Mixing them up is why so many reviews contradict each other.\n\nSave this.\n\n#sillage #projection #longevity #fragrance101 #perfumeterms",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-11"
+                  },
+                  {
+                      "id":  "story1-R20",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-R20.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Learn",
+                      "note":  null,
+                      "original_date":  "2026-12-11"
+                  },
+                  {
+                      "id":  "story2-S20",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-S20.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "manual",
+                      "highlight":  null,
+                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+                      "original_date":  "2026-12-11"
+                  }
+              ],
+    "original_date":  "2026-12-11"
+}

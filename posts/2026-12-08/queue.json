@@ -1,0 +1,68 @@
+{
+    "date":  "2026-12-08",
+    "items":  [
+                  {
+                      "id":  "C06",
+                      "type":  "carousel",
+                      "time_utc":  "17:00",
+                      "files":  [
+                                    "C06-slide-01.jpg",
+                                    "C06-slide-02.jpg",
+                                    "C06-slide-03.jpg",
+                                    "C06-slide-04.jpg",
+                                    "C06-slide-05.jpg",
+                                    "C06-slide-06.jpg",
+                                    "C06-slide-07.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "Brands sell perfume. Perfumers write it.\n\nThe fastest way to grow your taste: when you love something, find the author and follow their work across houses.\n\nWho’s your favourite perfumer?\n\n#perfumer #jeanclaudeellena #dominiqueropion #oliviagiacobetti #franciskurkdjian",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-03"
+                  },
+                  {
+                      "id":  "R12",
+                      "type":  "reel",
+                      "time_utc":  "18:00",
+                      "files":  [
+                                    "R12-reel.mp4"
+                                ],
+                      "cover":  "R12-cover.jpg",
+                      "caption":  "Dupes are not a scandal and not a miracle.\n\nAnalysis can reveal much of a formula; matching the first ten minutes is the easy part. Matching material quality and the slow development over a day is where most alternatives part ways with the original.\n\nOne original or five alternatives: which would you rather own?\n\n#dupes #fragrancedupes #perfumecomparison #fragrancecommunity",
+                      "verified":  true,
+                      "status":  "ready",
+                      "original_date":  "2026-12-03"
+                  },
+                  {
+                      "id":  "story1-C06",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-1-C06.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Discover",
+                      "note":  null,
+                      "original_date":  "2026-12-03"
+                  },
+                  {
+                      "id":  "story2-R12",
+                      "type":  "story",
+                      "time_utc":  "18:15",
+                      "files":  [
+                                    "STORY-2-R12.jpg"
+                                ],
+                      "cover":  null,
+                      "caption":  "",
+                      "verified":  true,
+                      "status":  "ready",
+                      "highlight":  "Learn",
+                      "note":  null,
+                      "original_date":  "2026-12-03"
+                  }
+              ],
+    "original_date":  "2026-12-03"
+}
