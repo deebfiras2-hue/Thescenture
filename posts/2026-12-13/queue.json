@@ -1,68 +1,75 @@
 {
-    "date":  "2026-12-13",
-    "items":  [
-                  {
-                      "id":  "C08",
-                      "type":  "carousel",
-                      "time_utc":  "17:00",
-                      "files":  [
-                                    "C08-slide-01.jpg",
-                                    "C08-slide-02.jpg",
-                                    "C08-slide-03.jpg",
-                                    "C08-slide-04.jpg",
-                                    "C08-slide-05.jpg",
-                                    "C08-slide-06.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "Perfume’s best-kept open secret: most of it is composed by a handful of companies you’ve never seen on a bottle.\n\nOne of them, Symrise, sits in a small German town with a remarkable place in fragrance history.\n\nDid you know this already? Honest answers below.\n\n#fragranceindustry #givaudan #symrise #iff #perfumebusiness",
-                      "verified":  true,
-                      "status":  "ready",
-                      "original_date":  "2026-12-08"
-                  },
-                  {
-                      "id":  "R17",
-                      "type":  "held",
-                      "time_utc":  "",
-                      "files":  [
-
-                                ],
-                      "cover":  null,
-                      "caption":  "Skin matters, just less dramatically than the myth claims.\n\nSkin can change the pace of a perfume. Turning rose into something else entirely is a much bigger claim with much thinner evidence. Dose, placement and adaptation explain more than we admit.\n\nHas a perfume ever smelled completely different on you?\n\n#skinchemistry #perfumemyths #fragranceeducation #perfumetips",
-                      "verified":  false,
-                      "status":  "held",
-                      "original_date":  "2026-12-08",
-                      "note":  "Not ready (no media file). Never auto-published."
-                  },
-                  {
-                      "id":  "story1-C08",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-1-C08.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "ready",
-                      "highlight":  "Houses",
-                      "note":  null,
-                      "original_date":  "2026-12-08"
-                  },
-                  {
-                      "id":  "story2-S17",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-2-S17.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "ready",
-                      "highlight":  "Learn",
-                      "note":  null,
-                      "original_date":  "2026-12-08"
-                  }
-              ],
-    "original_date":  "2026-12-08"
+ "date": "2026-12-13",
+ "items": [
+  {
+   "id": "C08",
+   "type": "carousel",
+   "time_utc": "17:00",
+   "files": [
+    "C08-slide-01.jpg",
+    "C08-slide-02.jpg",
+    "C08-slide-03.jpg",
+    "C08-slide-04.jpg",
+    "C08-slide-05.jpg",
+    "C08-slide-06.jpg"
+   ],
+   "cover": null,
+   "caption": "Perfume’s best-kept open secret: most of it is composed by a handful of companies you’ve never seen on a bottle.\n\nOne of them, Symrise, sits in a small German town with a remarkable place in fragrance history.\n\nDid you know this already? Honest answers below.\n\n#fragranceindustry #givaudan #symrise #iff #perfumebusiness",
+   "verified": true,
+   "status": "posted",
+   "original_date": "2026-12-08",
+   "media_id": "18139389976738015",
+   "permalink": "https://www.instagram.com/p/Dg5Y_ZRjPkV/",
+   "posted_at": "2026-12-13T17:14:32Z"
+  },
+  {
+   "id": "R17",
+   "type": "held",
+   "time_utc": "",
+   "files": [],
+   "cover": null,
+   "caption": "Skin matters, just less dramatically than the myth claims.\n\nSkin can change the pace of a perfume. Turning rose into something else entirely is a much bigger claim with much thinner evidence. Dose, placement and adaptation explain more than we admit.\n\nHas a perfume ever smelled completely different on you?\n\n#skinchemistry #perfumemyths #fragranceeducation #perfumetips",
+   "verified": false,
+   "status": "held",
+   "original_date": "2026-12-08",
+   "note": "Not ready (no media file). Never auto-published."
+  },
+  {
+   "id": "story1-C08",
+   "type": "story",
+   "time_utc": "18:15",
+   "files": [
+    "STORY-1-C08.jpg"
+   ],
+   "cover": null,
+   "caption": "",
+   "verified": true,
+   "status": "posted",
+   "highlight": "Houses",
+   "note": null,
+   "original_date": "2026-12-08",
+   "media_id": "18362547997168683",
+   "permalink": "https://www.instagram.com/stories/thescenture/4051379334597756409",
+   "posted_at": "2026-12-13T17:14:40Z"
+  },
+  {
+   "id": "story2-S17",
+   "type": "story",
+   "time_utc": "18:15",
+   "files": [
+    "STORY-2-S17.jpg"
+   ],
+   "cover": null,
+   "caption": "",
+   "verified": true,
+   "status": "posted",
+   "highlight": "Learn",
+   "note": null,
+   "original_date": "2026-12-08",
+   "media_id": "18489554086113705",
+   "permalink": "https://www.instagram.com/stories/thescenture/4051379400070686982",
+   "posted_at": "2026-12-13T17:14:55Z"
+  }
+ ],
+ "original_date": "2026-12-08"
 }
