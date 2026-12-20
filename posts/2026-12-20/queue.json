@@ -1,67 +1,70 @@
 {
-    "date":  "2026-12-20",
-    "items":  [
-                  {
-                      "id":  "C11",
-                      "type":  "carousel",
-                      "time_utc":  "17:00",
-                      "files":  [
-                                    "C11-slide-01.jpg",
-                                    "C11-slide-02.jpg",
-                                    "C11-slide-03.jpg",
-                                    "C11-slide-04.jpg",
-                                    "C11-slide-05.jpg",
-                                    "C11-slide-06.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "Winter changes the physics of perfume, not just the mood.\n\nCold air slows evaporation and heated rooms speed it up, so dose for the room you’ll spend the evening in, not the street.\n\nYour winter signature?\n\n#winterperfume #fragrancetips #perfumeeducation #winterfragrance",
-                      "verified":  true,
-                      "status":  "ready",
-                      "original_date":  "2026-12-15"
-                  },
-                  {
-                      "id":  "R24",
-                      "type":  "reel",
-                      "time_utc":  "18:00",
-                      "files":  [
-                                    "R24-reel.mp4"
-                                ],
-                      "cover":  "R24-cover.jpg",
-                      "caption":  "Before anyone smells a perfume, they see it.\n\nIn 1907 René Lalique began designing perfume bottles for François Coty, and the bottle became a designed object: glass you want to keep long after it’s empty.\n\nDo you keep your empty bottles?\n\n#lalique #coty #perfumebottle #perfumehistory #artnouveau",
-                      "verified":  true,
-                      "status":  "ready",
-                      "original_date":  "2026-12-15"
-                  },
-                  {
-                      "id":  "story1-R24",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-1-R24.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "ready",
-                      "highlight":  "Houses",
-                      "note":  null,
-                      "original_date":  "2026-12-15"
-                  },
-                  {
-                      "id":  "story2-S24",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-2-S24.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "ready",
-                      "highlight":  "Houses",
-                      "note":  null,
-                      "original_date":  "2026-12-15"
-                  }
-              ],
-    "original_date":  "2026-12-15"
+    "date": "2026-12-20",
+    "items": [
+        {
+            "id": "C11",
+            "type": "carousel",
+            "time_utc": "17:00",
+            "files": [
+                "C11-slide-01.jpg",
+                "C11-slide-02.jpg",
+                "C11-slide-03.jpg",
+                "C11-slide-04.jpg",
+                "C11-slide-05.jpg",
+                "C11-slide-06.jpg"
+            ],
+            "cover": null,
+            "caption": "Winter changes the physics of perfume, not just the mood.\n\nCold air slows evaporation and heated rooms speed it up, so dose for the room you’ll spend the evening in, not the street.\n\nYour winter signature?\n\n#winterperfume #fragrancetips #perfumeeducation #winterfragrance",
+            "verified": true,
+            "status": "posted",
+            "original_date": "2026-12-15",
+            "media_id": "18099271475169081",
+            "permalink": "https://www.instagram.com/p/DhLZpYODeaI/",
+            "posted_at": "2026-12-20T17:06:42.202546Z"
+        },
+        {
+            "id": "R24",
+            "type": "reel",
+            "time_utc": "18:00",
+            "files": [
+                "R24-reel.mp4"
+            ],
+            "cover": "R24-cover.jpg",
+            "caption": "Before anyone smells a perfume, they see it.\n\nIn 1907 René Lalique began designing perfume bottles for François Coty, and the bottle became a designed object: glass you want to keep long after it’s empty.\n\nDo you keep your empty bottles?\n\n#lalique #coty #perfumebottle #perfumehistory #artnouveau",
+            "verified": true,
+            "status": "ready",
+            "original_date": "2026-12-15"
+        },
+        {
+            "id": "story1-R24",
+            "type": "story",
+            "time_utc": "18:15",
+            "files": [
+                "STORY-1-R24.jpg"
+            ],
+            "cover": null,
+            "caption": "",
+            "verified": true,
+            "status": "ready",
+            "highlight": "Houses",
+            "note": null,
+            "original_date": "2026-12-15"
+        },
+        {
+            "id": "story2-S24",
+            "type": "story",
+            "time_utc": "18:15",
+            "files": [
+                "STORY-2-S24.jpg"
+            ],
+            "cover": null,
+            "caption": "",
+            "verified": true,
+            "status": "ready",
+            "highlight": "Houses",
+            "note": null,
+            "original_date": "2026-12-15"
+        }
+    ],
+    "original_date": "2026-12-15"
 }
