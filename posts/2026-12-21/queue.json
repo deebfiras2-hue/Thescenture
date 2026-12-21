@@ -1,49 +1,55 @@
 {
-    "date":  "2026-12-21",
-    "items":  [
-                  {
-                      "id":  "R25",
-                      "type":  "reel",
-                      "time_utc":  "18:00",
-                      "files":  [
-                                    "R25-reel.mp4"
-                                ],
-                      "cover":  "R25-cover.jpg",
-                      "caption":  "A small kindness for the holiday dinners ahead: trust your first spray.\n\nYour nose adapts to your own perfume within a short time; the people around you don’t. ‘I can’t smell it anymore’ usually means it’s working.\n\nHappy holidays from The Scenture.\n\n#olfactoryadaptation #perfumetips #fragrance #holidays",
-                      "verified":  true,
-                      "status":  "ready",
-                      "original_date":  "2026-12-16"
-                  },
-                  {
-                      "id":  "story1-R25",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-1-R25.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "ready",
-                      "highlight":  "Learn",
-                      "note":  null,
-                      "original_date":  "2026-12-16"
-                  },
-                  {
-                      "id":  "story2-S25",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-2-S25.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "manual",
-                      "highlight":  "Ask us",
-                      "note":  "Sticker story: post by hand on the phone (see POST-THIS.txt)",
-                      "original_date":  "2026-12-16"
-                  }
-              ],
-    "original_date":  "2026-12-16"
+    "date": "2026-12-21",
+    "items": [
+        {
+            "id": "R25",
+            "type": "reel",
+            "time_utc": "18:00",
+            "files": [
+                "R25-reel.mp4"
+            ],
+            "cover": "R25-cover.jpg",
+            "caption": "A small kindness for the holiday dinners ahead: trust your first spray.\n\nYour nose adapts to your own perfume within a short time; the people around you don’t. ‘I can’t smell it anymore’ usually means it’s working.\n\nHappy holidays from The Scenture.\n\n#olfactoryadaptation #perfumetips #fragrance #holidays",
+            "verified": true,
+            "status": "posted",
+            "original_date": "2026-12-16",
+            "media_id": "18119504189166793",
+            "permalink": "https://www.instagram.com/reel/DhOFPLJJ2ws/",
+            "posted_at": "2026-12-21T18:07:00.425904Z"
+        },
+        {
+            "id": "story1-R25",
+            "type": "story",
+            "time_utc": "18:15",
+            "files": [
+                "STORY-1-R25.jpg"
+            ],
+            "cover": null,
+            "caption": "",
+            "verified": true,
+            "status": "posted",
+            "highlight": "Learn",
+            "note": null,
+            "original_date": "2026-12-16",
+            "media_id": "18023056298973401",
+            "permalink": "https://www.instagram.com/stories/thescenture/4057203846207508923",
+            "posted_at": "2026-12-21T18:07:00.425904Z"
+        },
+        {
+            "id": "story2-S25",
+            "type": "story",
+            "time_utc": "18:15",
+            "files": [
+                "STORY-2-S25.jpg"
+            ],
+            "cover": null,
+            "caption": "",
+            "verified": true,
+            "status": "manual",
+            "highlight": "Ask us",
+            "note": "Sticker story: post by hand on the phone (see POST-THIS.txt)",
+            "original_date": "2026-12-16"
+        }
+    ],
+    "original_date": "2026-12-16"
 }
