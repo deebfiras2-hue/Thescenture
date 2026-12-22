@@ -1,67 +1,70 @@
 {
-    "date":  "2026-12-22",
-    "items":  [
-                  {
-                      "id":  "C12",
-                      "type":  "carousel",
-                      "time_utc":  "17:00",
-                      "files":  [
-                                    "C12-slide-01.jpg",
-                                    "C12-slide-02.jpg",
-                                    "C12-slide-03.jpg",
-                                    "C12-slide-04.jpg",
-                                    "C12-slide-05.jpg",
-                                    "C12-slide-06.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "‘All-natural’ is a marketing claim, not a quality score. ‘Chemical’ isn’t an insult; everything is chemistry.\n\nThe interesting question is never natural or synthetic. It’s whether the materials are used well.\n\nWhich fact surprised you?\n\n#naturalvssynthetic #perfumeingredients #fragranceeducation #cleanbeauty",
-                      "verified":  true,
-                      "status":  "ready",
-                      "original_date":  "2026-12-17"
-                  },
-                  {
-                      "id":  "R26",
-                      "type":  "reel",
-                      "time_utc":  "18:00",
-                      "files":  [
-                                    "R26-reel.mp4"
-                                ],
-                      "cover":  "R26-cover.jpg",
-                      "caption":  "Most perfume names are poetry. Le Labo’s are closer to a lab label.\n\nEach name is the main note plus the number of ingredients in the formula. So Santal 33: sandalwood, thirty-three ingredients.\n\nWhich Le Labo number do you know by heart?\n\nPhoto: The Honest Channel / Wikimedia Commons, CC BY 3.0.\n\n#lelabo #santal33 #sandalwood #nicheperfume #fragrance",
-                      "verified":  true,
-                      "status":  "ready",
-                      "original_date":  "2026-12-17"
-                  },
-                  {
-                      "id":  "story1-C12",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-1-C12.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "ready",
-                      "highlight":  "Learn",
-                      "note":  null,
-                      "original_date":  "2026-12-17"
-                  },
-                  {
-                      "id":  "story2-R26",
-                      "type":  "story",
-                      "time_utc":  "18:15",
-                      "files":  [
-                                    "STORY-2-R26.jpg"
-                                ],
-                      "cover":  null,
-                      "caption":  "",
-                      "verified":  true,
-                      "status":  "ready",
-                      "highlight":  "Discover",
-                      "note":  null,
-                      "original_date":  "2026-12-17"
-                  }
-              ],
-    "original_date":  "2026-12-17"
+    "date": "2026-12-22",
+    "items": [
+        {
+            "id": "C12",
+            "type": "carousel",
+            "time_utc": "17:00",
+            "files": [
+                "C12-slide-01.jpg",
+                "C12-slide-02.jpg",
+                "C12-slide-03.jpg",
+                "C12-slide-04.jpg",
+                "C12-slide-05.jpg",
+                "C12-slide-06.jpg"
+            ],
+            "cover": null,
+            "caption": "‘All-natural’ is a marketing claim, not a quality score. ‘Chemical’ isn’t an insult; everything is chemistry.\n\nThe interesting question is never natural or synthetic. It’s whether the materials are used well.\n\nWhich fact surprised you?\n\n#naturalvssynthetic #perfumeingredients #fragranceeducation #cleanbeauty",
+            "verified": true,
+            "status": "posted",
+            "original_date": "2026-12-17",
+            "media_id": "18185524699440366",
+            "permalink": "https://www.instagram.com/p/DhQjNz_mNc9/",
+            "posted_at": "2026-12-22T17:06:25Z"
+        },
+        {
+            "id": "R26",
+            "type": "reel",
+            "time_utc": "18:00",
+            "files": [
+                "R26-reel.mp4"
+            ],
+            "cover": "R26-cover.jpg",
+            "caption": "Most perfume names are poetry. Le Labo’s are closer to a lab label.\n\nEach name is the main note plus the number of ingredients in the formula. So Santal 33: sandalwood, thirty-three ingredients.\n\nWhich Le Labo number do you know by heart?\n\nPhoto: The Honest Channel / Wikimedia Commons, CC BY 3.0.\n\n#lelabo #santal33 #sandalwood #nicheperfume #fragrance",
+            "verified": true,
+            "status": "ready",
+            "original_date": "2026-12-17"
+        },
+        {
+            "id": "story1-C12",
+            "type": "story",
+            "time_utc": "18:15",
+            "files": [
+                "STORY-1-C12.jpg"
+            ],
+            "cover": null,
+            "caption": "",
+            "verified": true,
+            "status": "ready",
+            "highlight": "Learn",
+            "note": null,
+            "original_date": "2026-12-17"
+        },
+        {
+            "id": "story2-R26",
+            "type": "story",
+            "time_utc": "18:15",
+            "files": [
+                "STORY-2-R26.jpg"
+            ],
+            "cover": null,
+            "caption": "",
+            "verified": true,
+            "status": "ready",
+            "highlight": "Discover",
+            "note": null,
+            "original_date": "2026-12-17"
+        }
+    ],
+    "original_date": "2026-12-17"
 }
